@@ -18,19 +18,6 @@ It combines Content-Based Filtering, Collaborative Filtering, and Hybrid Recomme
 - **Movie Posters:** Displays movie posters using the OMDb API.
 - **Interactive UI:** Built using Streamlit.
 
-## 📸 Application Screenshots
-
-### Home Page
-![CineMatch Home](screenshots/home.png)
-
-### Explore Movies
-![Explore Movies](screenshots/explore_movies.png)
-
-### Similar Movies
-![Similar Movies](screenshots/similar_movies.png)
-
-### Hybrid Recommendations
-![Hybrid Recommendations](screenshots/hybrid_recommendations.png)
 
 ## 🧠 Machine Learning Techniques
 
