@@ -4,6 +4,10 @@ CineMatch is a Machine Learning-powered Movie Recommendation System that helps u
 
 It combines Content-Based Filtering, Collaborative Filtering, and Hybrid Recommendation techniques to provide personalized movie suggestions.
 
+🌐 **Live Demo:** [Try CineMatch](https://cinematch-sgineuvybaklfa92bjpqxq.streamlit.app/)
+
+💻 **GitHub Repository:** [CineMatch](https://github.com/Vishal-Vetri-Vignesh/CineMatch)
+
 ## 🚀 Features
 
 - **Explore Movies:** Browse and search movies from the dataset.
